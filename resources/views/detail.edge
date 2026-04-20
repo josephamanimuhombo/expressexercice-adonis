@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Détail du livre</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Détail du livre</h1>
+
+    <div class="card">
+      <h2>{{ livre.titre }}</h2>
+      <p><strong>Auteur :</strong> {{ livre.auteur }}</p>
+      <p><strong>Année :</strong> {{ livre.annee }}</p>
+      <p><strong>Résumé :</strong> {{ livre.resume }}</p>
+
+      <h3>Avis</h3>
+
+      @if(livre.avis.length > 0)
+        <ul>
+          @each(unAvis in livre.avis)
+            <li>{{ unAvis }}</li>
+          @end
+        </ul>
+      @else
+        <p>Aucun avis pour ce livre.</p>
+      @end
+    </div>
+
+    <div class="actions">
+      <a href="/livres" class="btn">Retour à la liste</a>
+      <a href="/livres/{{ livre.id }}/avis" class="btn">Laisser un avis</a>
+    </div>
+  </div>
+</body>
+</html>

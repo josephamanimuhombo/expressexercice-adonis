@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmation d'ajout</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Livre ajouté avec succès</h1>
+
+    <div class="message-box">
+      <p>
+        Le livre <strong>{{ data.titre }}</strong> de
+        <strong>{{ data.auteur }}</strong> a bien été ajouté.
+      </p>
+    </div>
+
+    <div class="actions">
+      <a href="/livres" class="btn">Voir les livres</a>
+      <a href="/livres/create" class="btn">Ajouter un autre livre</a>
+      <a href="/" class="btn">Accueil</a>
+    </div>
+  </div>
+</body>
+</html>

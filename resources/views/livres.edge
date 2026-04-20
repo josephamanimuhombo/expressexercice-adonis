@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liste des livres</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Liste des livres</h1>
+
+    <div class="actions">
+      <a href="/" class="btn">Accueil</a>
+      <a href="/livres/create" class="btn">Ajouter un livre</a>
+    </div>
+
+    <div class="cards">
+      @each(livre in livres)
+        <div class="card">
+          <h2>{{ livre.titre }}</h2>
+          <p><strong>Auteur :</strong> {{ livre.auteur }}</p>
+          <p><strong>Année :</strong> {{ livre.annee }}</p>
+          <a href="/livres/{{ livre.id }}" class="btn">Voir le détail</a>
+        </div>
+      @end
+    </div>
+  </div>
+</body>
+</html>

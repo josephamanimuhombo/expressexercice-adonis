@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajouter un livre</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Ajouter un nouveau livre</h1>
+
+    <form action="/livres" method="POST" class="form">
+      <label for="titre">Titre</label>
+      <input type="text" id="titre" name="titre" required />
+
+      <label for="auteur">Auteur</label>
+      <input type="text" id="auteur" name="auteur" required />
+
+      <label for="annee">Année</label>
+      <input type="number" id="annee" name="annee" required />
+
+      <label for="resume">Résumé</label>
+      <textarea id="resume" name="resume" required></textarea>
+
+      <button type="submit" class="btn">Ajouter le livre</button>
+    </form>
+
+    <div class="actions">
+      <a href="/livres" class="btn">Retour</a>
+    </div>
+  </div>
+</body>
+</html>

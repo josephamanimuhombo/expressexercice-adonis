@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmation avis</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Avis envoyé avec succès</h1>
+
+    <div class="message-box">
+      <p>Votre avis sur <strong>{{ livre.titre }}</strong> a bien été enregistré.</p>
+      <p><strong>Message :</strong> {{ message }}</p>
+    </div>
+
+    <div class="actions">
+      <a href="/livres/{{ livre.id }}" class="btn">Retour au livre</a>
+      <a href="/livres" class="btn">Liste des livres</a>
+      <a href="/" class="btn">Accueil</a>
+    </div>
+  </div>
+</body>
+</html>
